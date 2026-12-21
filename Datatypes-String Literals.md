@@ -9,10 +9,12 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
-men_stepped_on_the_moon=input()
+```
+men_stepped_on_the_moon=int(input())
 print(men_stepped_on_the_moon)
+```
 ## Output
-Hello World
-Hello World
+<img width="432" height="262" alt="image" src="https://github.com/user-attachments/assets/21b5addd-c267-4567-9e82-8a3cea82197a" />
+
 ## Result
 Thus,the Python program to read a string form the user and print it was executed successfully and the output was verified.
